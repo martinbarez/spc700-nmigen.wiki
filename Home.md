@@ -23,4 +23,6 @@ I just started and wanted to push this out there, but I have some work to do on 
 
 `registers.py` has some declarations for registers. I wish I could use some defined structure. nMigen has layouts and records, but [they'll be deprecated at some point](https://github.com/nmigen/nmigen/pull/368#issuecomment-655350307) so I prefer to wait.
 
-Also, I'm using isort and black to format the code.
+I'm implementing the instructions by adressing mode (the other option would be by type). There are two reasons for it, the first is that I feel there is more complexity and thus, lines of code, in how the data is read and written than just the processing, and also that I find it easier to discern a MOV and a DEC with the same adressing mode in the same file than the 41 MOVs there are.
+
+I'm using isort and black to format the code.
