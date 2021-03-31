@@ -1,5 +1,17 @@
 This is just a way to keep some log without filling up the readme.
 
+## 31/03/2021
+I've been writing the ALU for the last days and in that time I've discovered some stuff.
+* A bunch of tests made by blargg when he wrote his emulator. They are completely undocumented so maybe I can write something about them
+* A document which looks like a starting point for Anomie's docs, but contains pseudocode for most functions (with it on hand I've looked if I could find other sources for it but there don't seem to be any)
+* That the SPC is little endian.
+
+I discovered that last point with the ALU mostly finished and because I don't hate myself enough to neither write it again nor perform all the calculations in little endian, I've just let it as it is and made a wrapper that inverts the endianness from inputs and outputs. Not that this is really special, but worth commenting if anyone wonders.
+Apart from that, the ALU is completely combinatorial and has its own formal verification so I can just assume correctness when I verify the core. For now I've implemented the 16 most basic ops, still missing some complex, double width and bit manipulation ops.
+With the ALU being stateless I'm not sure how I'm going to implement the multicycle instructions.
+
+I've thought about what I said last time about simplifying the code and I've decided not to. I prefer to set every signal explicitly every cycle.
+
 ## 28/03/2021
 I've just pushed the first commit and there are a few things I want to comment on.
 ##### Before starting
