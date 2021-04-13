@@ -1,5 +1,12 @@
 This is just a way to keep some log without filling up the readme.
 
+## 13/04/2021
+I'm moving! I found a job back home and changing countries takes some time so I haven't been able to work on this a lot.
+
+In these two weeks I've basically realized that not all instructions worked as I supposed to, so I changed how the opcode is fetched and the first execute cycle, then wrote the multiplier and now the divider. I believe they are cycle accurate so I'm quite happy with them. I also wrote the whole list of instructions by their addressing mode so I'll know a bit better where to continue.
+
+There is still some small stuff I have to fix (flags) or adjust (optimizing software wise) but everything seems to be fitting in it's place like pieces of a puzzle. It was actually one fear I had when I started the project; I have neither written a CPU before nor done anything more than a blinky in nMigen. Until now.
+
 ## 31/03/2021
 I've been writing the ALU for the last days and in that time I've discovered some stuff.
 * A bunch of tests made by blargg when he wrote his emulator. They are completely undocumented so maybe I can write something about them
